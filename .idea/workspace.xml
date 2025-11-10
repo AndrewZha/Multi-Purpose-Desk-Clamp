@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7eae9991-eec4-470a-a67c-b8bb3666f18d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/CAD files/Clamp Assembly.SLDASM" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CAD files/Clamp Assembly.STL" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CAD files/Clamp Bse.SLDPRT" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CAD files/Clamp Handle.SLDPRT" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CAD files/Clamp Rod.SLDPRT" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CAD files/Table Tennis Net v2.0.STL" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/70426048279__3B509AEB-76B2-411B-B56.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/70426053218__C2807927-58F3-4639-B25.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/IMG_1578 (1).jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/IMG_1790.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/IMG_1810.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/IMG_1844.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/images/IMG_1845.jpg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="35IbAslnhOMELCPmf3p2aahzcIO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/mesel/Documents/GitHub/Multi-Purpose-Desk-Clamp",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\mesel\Documents\GitHub\Multi-Purpose-Desk-Clamp" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\mesel\Documents\GitHub\Multi-Purpose-Desk-Clamp\images" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7eae9991-eec4-470a-a67c-b8bb3666f18d" name="Changes" comment="" />
+      <created>1762800392796</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762800392796</updated>
+      <workItem from="1762800394100" duration="1135000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
